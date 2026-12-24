@@ -3,6 +3,12 @@
   src: url(../fonts/bodoni-svtytwo-sc-itc-tt-book.ttf);
 }
 
+@font-face {
+  font-family: 'SourGummy'; 
+  src: url('../fonts/SourGummy-VariableFont_wdth\,wght.ttf') format('truetype');
+}
+
+
 body {
   font-family: "Poppins", sans-serif;
   color: #0c0c0c;
@@ -54,7 +60,7 @@ body {
   position: relative;
   font-weight: bold;
   margin-bottom: 0;
-  font-family: "bodoni svtytwo sc itc tt book", sans-serif;
+  font-family: "", sans-serif;
   font-weight: 400;
   padding-bottom: 7px;
 }
@@ -125,7 +131,7 @@ a:focus {
   -webkit-box-direction: normal;
       -ms-flex-direction: column;
           flex-direction: column;
-  background-image: url(../images/hero-bg.jpg);
+  background-image: url(../images/maani-bg.png);
   background-size: cover;
   background-position: center bottom;
   background-repeat: no-repeat;
@@ -137,6 +143,8 @@ a:focus {
 }
 
 .header_section {
+  font-family:"SourGummy";
+  font-size: 30px;
   padding: 15px 0;
 }
 
@@ -303,7 +311,7 @@ a:focus {
   font-size: 4rem;
   font-weight: bold;
   margin-bottom: 15px;
-  font-family: "bodoni svtytwo sc itc tt book", sans-serif;
+  font-family: "SourGummy";
   font-weight: 400;
 }
 
@@ -543,7 +551,8 @@ a:focus {
   background-position: center center;
   padding: 225px 0 175px 0;
   margin-top: 90px;
-  color: #ffffff;
+  color: #dc7f7f;
+  font-family: "SourGummy";
 }
 
 
@@ -558,7 +567,7 @@ a:focus {
 }
 
 .app_section .detail-box h2 span {
-  color: #de5858;
+  color: #dc7f7f;
 }
 
 .app_section .detail-box p {
@@ -579,12 +588,11 @@ a:focus {
 .app_section .detail-box .download_btn {
   display: inline-block;
   padding: 12px 45px;
-  background-color: #ffe537;
-  color: #000000;
+  background-image: url(../images/instagram.png);
+  background-size: cover;
   border-radius: 45px;
   -webkit-transition: all 0.3s;
   transition: all 0.3s;
-  border: 1px solid #ffe537;
   outline: none;
 }
 
@@ -722,12 +730,6 @@ a:focus {
   margin-top: -175px;
 }
 
-.info_section {
-  color: #ffffff;
-  padding: 100px 0;
-  background-color: #070e6a;
-}
-
 .info_section .contact_box {
   display: -webkit-box;
   display: -ms-flexbox;
@@ -798,16 +800,15 @@ a:focus {
 
 /* footer section*/
 .footer_section {
+  background-color: #640a0a; /* Your dark red color */
+  color: #ffffff;
   position: relative;
   text-align: center;
-  background-color: #070e6a;
+  width: 100%;
+  padding: 60px 0 40px 0;
+  margin-top: 80px; /* Leaves room for the upward-sweeping corners */
 }
 
-.footer_section p {
-  color: #ffffff;
-  padding-bottom: 25px;
-  margin: 0;
-}
 
 .footer_section p a {
   color: inherit;
