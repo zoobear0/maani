@@ -82,6 +82,21 @@ body {
   width: 100%;
 }
 
+.recipe_section .box .img-box,
+.maani-img {
+  border-radius: 0 !important;
+}
+
+
+.maani-img{
+ width: 100%;          
+  max-width: 1000px; 
+  height: 300px;    
+  display: block;    
+  margin: 0 auto; 
+}
+
+
 a,
 a:hover,
 a:focus {
@@ -522,13 +537,15 @@ a:focus {
 }
 
 .app_section {
-  background-image: url(../images/app-bg.png);
+  background-image: url(../images/crimson-banner.png);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center center;
   padding: 225px 0 175px 0;
+  margin-top: 90px;
   color: #ffffff;
 }
+
 
 .app_section .row {
   -webkit-box-align: center;
@@ -541,7 +558,7 @@ a:focus {
 }
 
 .app_section .detail-box h2 span {
-  color: #ffe537;
+  color: #de5858;
 }
 
 .app_section .detail-box p {
@@ -698,8 +715,6 @@ a:focus {
 }
 
 .footer_container {
-  background-image: url(../images/footer-bg.png);
-  background-size: 100%;
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: top;
@@ -709,7 +724,7 @@ a:focus {
 
 .info_section {
   color: #ffffff;
-  padding: 45px 0;
+  padding: 100px 0;
   background-color: #070e6a;
 }
 
