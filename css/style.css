@@ -90,18 +90,17 @@ body {
 
 .recipe_section .box .img-box,
 .maani-img {
-  border-radius: 0 !important;
+  border-radius: 10px !important;
 }
 
-
-.maani-img{
- width: 100%;          
-  max-width: 1000px; 
-  height: 300px;    
-  display: block;    
-  margin: 0 auto; 
+.maani-img {
+  width: 100% !important;
+  max-width: 5000px !important; 
+  height: auto !important;   
+  max-height: 5000px !important;
+  display: block;
+  margin: 0 auto;
 }
-
 
 a,
 a:hover,
@@ -144,7 +143,7 @@ a:focus {
 
 .header_section {
   font-family:"SourGummy";
-  font-size: 30px;
+  font-size: 50px;
   padding: 15px 0;
 }
 
@@ -399,8 +398,9 @@ a:focus {
 
 .slider_section .slider_container .img-box img {
   width: 100%;
-  border: 10px solid #1a1a19;
-  border-radius: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
 }
 
 .slider_section .slider_container .slick-active .img-box {
@@ -545,11 +545,11 @@ a:focus {
 }
 
 .app_section {
-  background-image: url(../images/crimson-banner.png);
+  background: linear-gradient(to right, #510e0e, #7b1d1d, #510e0e);
   background-size: 100% 100%;
   background-repeat: no-repeat;
   background-position: center center;
-  padding: 225px 0 175px 0;
+  padding: 25px 0 25px 0;
   margin-top: 90px;
   color: #dc7f7f;
   font-family: "SourGummy";
@@ -603,6 +603,7 @@ a:focus {
 
 .about_section .box {
   text-align: center;
+  font-family:"SourGummy";
 }
 
 .about_section img {
@@ -720,6 +721,12 @@ a:focus {
 .client_section .carousel-control-next:hover {
   background-color: #4855fe;
   color: #ffffff;
+}
+
+.instagram{
+  text-align: right;
+  margin-top: 45px;
+  font-family:"SourGummy";
 }
 
 .footer_container {
